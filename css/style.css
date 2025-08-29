@@ -1,0 +1,383 @@
+/* GLOBAL */
+html {
+    height: 100%;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    height: 100%;
+    cursor: default;
+}
+
+/* user */
+label,
+input,
+a,
+button {
+    cursor: inherit;
+}
+
+/* HEADER */
+header {
+    overflow: hidden;
+    height: 9%;
+    background-image: linear-gradient(45deg, #FF512F 0%, #F09819 51%, #FF512F 100%);
+    display: flex;
+}
+
+#innerHeader {
+    list-style: none;
+    display: flex;
+    flex-direction: row-reverse;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+#innerHeader img {
+    height: 5.2em;
+}
+
+/* MENU NAVIGATION*/
+section {
+    min-height: 81%;
+}
+
+/* FOOTER */
+
+footer {
+    height: 10%;
+    overflow: hidden;
+}
+
+
+
+/* Source bouton : https://getcssscan.com/css-buttons-examples */
+.btn {
+    margin: 10px;
+    padding: 15px 30px;
+    text-align: center;
+    text-transform: uppercase;
+    transition: 0.5s;
+    background-size: 200% auto;
+    color: white;
+    border-radius: 10px;
+    display: block;
+    border: 0px;
+    font-weight: 700;
+    box-shadow: 0px 0px 14px -7px #f09819;
+    background-image: linear-gradient(45deg, #FF512F 0%, #F09819 51%, #FF512F 100%);
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+}
+
+.btn:hover {
+    background-position: right center;
+    color: #fff;
+    text-decoration: none;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+/* Source text-box : https://freefrontend.com/assets/zip/css-input-text/2023-input-with-gradient-borderdark.zip 
+    Amélioré, adapté au deseign de notre projet et appliqué aux input
+*/
+.filtres form {
+    display: flex;
+}
+
+.input-group {
+    max-width: 20em;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.lbl_input {
+    position: absolute;
+    left: 3em;
+    top: -0.4em;
+    background: #FFF;
+    padding: 0 0.2em;
+    text-transform: uppercase;
+    font-size: 0.875em;
+    color: #000;
+    cursor: pointer;
+}
+
+.input {
+    color: #000;
+    line-height: 1;
+    border-style: none;
+    outline: none;
+    padding: 0.8em 1em;
+    border: 0.25em solid transparent;
+    background-image: linear-gradient(#FFF, #FFF), linear-gradient(45deg, #FF512F 0%, #F09819 51%, #FF512F 100%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    border-radius: 1.8em;
+    background-size: 200% 100%;
+    transition: background-position 0.8s ease-out;
+}
+
+/*==================== Modal ====================*/
+
+.overlay {
+    position: fixed;
+    opacity: 0;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    pointer-events: none;
+    background-color: rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+.overlay.active {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.modal{
+    z-index: 1001;
+}
+
+/*==================== CONNEXION ====================*/
+
+#btn_login {
+    height: 5.2em;
+    margin-right: 1%;
+}
+
+#btn_login:hover {
+    background-color: rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+#connexion {
+    height: fit-content;
+    width: 10%;
+    padding: 1%;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    background-image: linear-gradient(45deg, #FF512F 0%, #F09819 51%, #FF512F 100%);
+    border: white solid 1px;
+    border-radius: 1.5vh;
+    position: fixed;
+    top: 10%;
+    left: 88%;
+    
+
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 150ms linear;
+}
+
+#connexion.active {
+    visibility: visible;
+    opacity: 1;
+    transition: opacity 150ms linear;
+}
+
+/*==================== LIENS INFORMATIONS PERSONNELLES ====================*/
+
+
+#infoPerso {
+    height: fit-content;
+    width: 15%;
+    padding: 1%;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    background-image: linear-gradient(45deg, #FF512F 0%, #F09819 51%, #FF512F 100%);
+    border: white solid 1px;
+    border-radius: 1.5vh;
+    position: fixed;
+    top: 10%;
+    left: 88%;
+    
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 150ms linear;
+}
+
+#infoPerso.active {
+    visibility: visible;
+    opacity: 1;
+    transition: opacity 150ms linear;
+}
+
+/*==================== Formulaire Liste Menu ====================*/
+.list-menu {
+    display: flex;
+    justify-content: space-around;
+}
+.list-menu a{
+    text-decoration: none;
+}
+.list-menu #calendrier_container {
+    width: 39%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.menu_du_jour {
+    display: flex;
+    justify-content: space-around;
+    width: 55%;
+}
+
+/*==================== Affichage des calendrier ====================*/
+.calendrier {
+    background-color: white;
+    border-radius: 1em;
+    padding: 0.5em;
+    width: 100%;
+}
+
+.nav_cal {
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    margin-bottom: 10px;
+
+}
+
+.calendrier table {
+    border-radius: 1em;
+    padding: 0.5em;
+    width: 100%;
+    aspect-ratio: 3/2;
+}
+
+.calendrier th,
+.calendrier td {
+    border: solid 1px black;
+    height: 2em;
+    text-align: center;
+}
+
+.calendrier td.selected {
+    background-color: cadetblue;
+    color:white;    
+}
+
+.calendrier thead{
+    background-color: #F09819;
+}
+.calendrier h1{
+    text-align: center;
+    flex: 8;
+}
+
+.calendrier button{
+    flex: 1;
+}
+
+/*==================== Affichage menu ====================*/
+.list-menu {
+    background-image: url('../image/fond.jpg');;
+    background-size: cover;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.list-menu > button{
+    height: 4em;
+}
+.list-menu  .section_calendrier{
+    flex:1.2;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.list-menu  #calendrier_container{
+    width: 90%;
+}
+.menu_du_jour{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 55%;
+}
+.menu {
+    max-height: 100%;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 40%;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    height: fit-content;
+
+}
+.menu .image_menu{
+    width: 100%;
+    height: 20em;
+    align-items: center;
+}
+
+.menu img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.menu textarea{
+    resize: none;
+    height: 10em;
+}
+.input-menu{
+    display: flex;
+}
+/*==================== Affichage de popup ====================*/
+.popup_conteneur{
+    z-index: 1200;
+    position: fixed;
+    top: 0em;
+    padding-top: 1em;
+    left: 50%;
+    transform: translate(-50%);
+    width: 25%;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 20px;
+}
+.popup{
+    z-index: 1201;
+    border-radius: 2em;
+    padding: 0 1em;
+    background: lightgray;
+    box-shadow: 1px 1px 5px 5px black;
+    transform: translateY(-20px);
+    opacity: 0;
+    transition: 0.3s ease;
+}
+.popup h3{
+    margin-bottom:0;
+}
+.popup p{
+    margin-top: 8px;
+    text-align: center;
+}
+/*animation des popup*/
+.popup.active {
+    transform: translateY(0);
+    opacity: 1;
+}
+.popup.closing {
+    transform: translateY(0);
+    opacity: 0;
+}

@@ -1,0 +1,21 @@
+#formChangeID {
+    width: 500px;
+    margin: auto;
+    padding: 20px;
+    /* Je sais pas si je laisse comme ca ou pas donc en commentaire pour le moment */
+    /* border: 1px solid #ccc;
+    border-radius: 8px; */
+}
+
+#formChangeID fieldset {
+    border: 1px solid #ccc;
+    width: 500px;
+    padding: 20px;
+    margin: auto;
+}
+
+.btn {
+    width: 450px;
+    margin: auto;
+    padding: 20px;
+}

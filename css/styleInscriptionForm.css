@@ -1,0 +1,18 @@
+#formulaireInscription {
+    width: 500px;
+    margin: auto;
+    padding: 20px;
+    /* Je sais pas si je laisse comme ca ou pas donc en commentaire pour le moment */
+    /* border: 1px solid #ccc;
+    border-radius: 8px; */
+}
+
+#formulaireInscription fieldset {
+    border: 1px solid #ccc;
+}
+
+.btn {
+    width: 500px;
+    margin: auto;
+    padding: 20px;
+}

@@ -1,0 +1,18 @@
+section {
+    margin: auto;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+table form {
+    display: flex;
+
+}
+
+section>form {
+    width: fit-content;
+    margin-left: auto;
+}

@@ -1,0 +1,16 @@
+/* stylePanierGestion.css */
+.table-status-payee {
+    color: green;
+}
+
+.table-status-annulee {
+    color: green;
+}
+
+.table-status-archive {
+    color: green;
+}
+
+.table-status-en-attente {
+    color: yellow;
+}

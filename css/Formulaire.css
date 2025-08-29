@@ -1,0 +1,27 @@
+
+.Vertical-Formulaire fieldset {
+    display: flex;
+    flex-direction: column;
+}
+
+.Vertical-Formulaire .input-group {
+    margin-top: 1em;
+    width: 80%;
+}
+
+.btn-image-group {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-image-group input[type=file] {
+    left: 0;
+    top: 0;
+    opacity: 0;
+    position: absolute;
+    font-size: 90px;
+}
+
+.btn-image-group input[type=file]:hover {
+    cursor: pointer;
+}

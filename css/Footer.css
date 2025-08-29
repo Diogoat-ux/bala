@@ -1,0 +1,25 @@
+footer {
+    background-color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.logo {
+    height: 100%;
+}
+
+footer iframe {
+    width: 70%;
+    height: 90%;
+    border: none;
+}
+
+.Contacte {
+    list-style-type: none;
+}
+
+.Contacte a {
+    text-decoration: none;
+    color: white;
+}

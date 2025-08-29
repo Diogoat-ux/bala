@@ -1,0 +1,20 @@
+.produit-detail {
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+
+.produit-info {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.produit-details p {
+    font-size: 14px;
+    color: #555;
+    margin: 0 0 10px;
+}

@@ -1,0 +1,38 @@
+section{
+    display: flex;
+}
+
+.ReservationMenu{
+    display: flex;
+    justify-content: space-around;
+}
+
+/* Chatgpt m'a fourni un css que jai modifié */
+#formulaireReservation {
+    width: 500px;
+    margin: auto;
+    padding: 20px;
+    /* Je sais pas si je laisse comme ca ou pas donc en commentaire pour le moment */
+    /* border: 1px solid #ccc;
+    border-radius: 8px; */
+}
+
+#formulaireReservation fieldset {
+    border: 1px solid #ccc;
+}
+
+.btn {
+    width: 100%;
+    margin-left: 0;
+}
+
+.section_calendrier{
+    flex: 1.2;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#calendrier_container{
+    width: 90%;
+}

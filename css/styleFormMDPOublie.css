@@ -1,0 +1,16 @@
+/* Chatgpt m'a fourni un css que jai modifié */
+#formulaireOublie {
+    width: 500px;
+    margin: auto;
+    padding: 20px;
+    align-items: center;
+}
+
+#formulaireOublie fieldset {
+    border: 1px solid #ccc;
+}
+
+h1{
+    text-align: center;
+}
+

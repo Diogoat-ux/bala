@@ -1,0 +1,19 @@
+table {
+    width: 100%;
+    /* Prend toute la largeur de la page */
+    border-collapse: collapse;
+    /* Supprime les espaces entre les cellules */
+}
+
+td {
+    padding: 8px;
+    /* Espacement à l'intérieur des cellules */
+}
+
+th {
+    text-align: left;
+}
+
+section {
+    padding: 5em;
+}

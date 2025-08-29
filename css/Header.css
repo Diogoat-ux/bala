@@ -1,0 +1,134 @@
+/*==================== BAR DE NAVIGATION VERRICAL ====================*/
+nav {
+    position: fixed;
+    top: 0;
+    left: -500px;
+    width: 498px;
+    height: 100%;
+    background-image: linear-gradient(180deg, #FF512F 50%, #F09819 100%);
+    color: white;
+    transition: left 0.3s ease;
+    border: #B97035 solid 1px;
+    z-index: 1000;
+}
+
+nav ul {
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+    display: none;
+    text-indent: 10%;
+}
+
+#navMenu {
+    display: flex;
+    flex-direction: column;
+}
+
+#navMenu li {
+    border-bottom: 1px solid #B97035;
+}
+
+#navMenu li ul {
+    text-align: center;
+    backdrop-filter: sepia(30%);
+}
+
+#navMenu a {
+    width: 100%;
+    height: 3em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+}
+
+#navMenu a:hover {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+/*=== Sous menu ===*/
+/*https://www.frogweb.fr/menu-deroulant-vertical/*/
+
+#navMenu .submenu_active {
+    display: block;
+    opacity: 1;
+}
+
+/*=== boutton toggle nav ===*/
+#closeMenuBtn {
+    color: white;
+    background-color: transparent;
+    border-radius: 25%;
+    border: white solid 2px;
+    height: 3em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    aspect-ratio: 1/1;
+    margin: 10px;
+    font-size: 1.3em;
+    align-items: center;
+    margin-left: auto;
+
+}
+
+#closeMenuBtn:hover {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.open-menu-btn {
+    font-size: 3em;
+    background-color: transparent;
+    color: #13416E;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.open-menu-btn:hover {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+/*==================== A REMPLIRE ====================*/
+.content {
+    padding: 20px;
+}
+
+
+#btn_panier {
+    height: 5.2em;
+    float: right;
+    border-radius: 15px;
+    margin-right: 1%;
+}
+
+#btn_panier img {
+    height: 100%;
+
+}
+
+#btn_panier:hover {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+#btn_panier {
+    position: relative;
+}
+
+#nb_articles_panier {
+    position: absolute;
+    top: 60px;
+    right: 0px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    padding: 5px;
+    font-size: 12px;
+    width: 20px;
+    height: 20px;
+    text-align: center;
+}

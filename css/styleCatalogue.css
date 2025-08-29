@@ -1,0 +1,108 @@
+/*Aide de chatGPT Saïam et Diogo pour le CSS */
+.contenu {
+    margin: auto;
+    width: 80%;
+}
+
+.content {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.content h1 {
+    font-size: 24px;
+    color: #333;
+    text-align: center;
+}
+
+
+.catalogue-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Carte du produit */
+.produit-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    width: calc(25% - 20px);
+    /* 4 cartes par ligne avec espace */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.produit-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.produit-details {
+    padding: 15px;
+}
+
+.produit-details h2 {
+    font-size: 18px;
+    color: #333;
+    margin: 0 0 10px;
+}
+
+.produit-details p {
+    font-size: 14px;
+    color: #555;
+    margin: 0 0 10px;
+}
+
+/*
+.produit-details .btn {
+    display: inline-block;
+    padding: 10px 15px;
+    color: #fff;
+    background-color: #007bff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.produit-details .btn:hover {
+    background-color: #0056b3;
+}*/
+
+
+.pagination {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.pagination a {
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 0 5px;
+    border-radius: 4px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.pagination a.active {
+    background-color: #0056b3;
+}
+
+.pagination a:hover {
+    background-color: #0056b3;
+}
+
+
+.content p {
+    text-align: center;
+    font-size: 16px;
+    color: #555;
+}

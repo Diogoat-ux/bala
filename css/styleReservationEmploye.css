@@ -1,0 +1,44 @@
+/* Chatgpt m'a fourni un css que jai modifié */
+
+#tableauRese {
+    justify-content: center;
+    width: 80%;
+    margin: auto;
+}
+
+thead {
+    color: white;
+}
+
+table,
+td,
+th {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-image: linear-gradient(45deg, #FF512F 0%, #F09819 51%, #FF512F 100%);
+}
+
+h1 {
+    text-align: center;
+}
+
+
+#formulaireFiltre {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    margin-left: 500px;
+}
+
+#menuImage {
+    max-height: 250px;
+}
+
+#vegeIcone {
+    max-height: 50px;
+}
